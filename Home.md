@@ -1,1 +1,1 @@
-Welcome to the FastMDX wiki!
+- ### [API usage](../API-usage)
