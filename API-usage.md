@@ -29,4 +29,4 @@ Result:
 
 There are plenty of properties and subproperties in the MDX file.
 
-Sorry for the lack of documentation.
+Sorry for the lack of documentation. For now you can use IntelliSense tips to navigate.
