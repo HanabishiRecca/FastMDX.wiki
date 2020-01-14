@@ -1,1 +1,1 @@
-- ### [API usage](../API-usage)
+- ### [API usage](./API-usage)
