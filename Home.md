@@ -1,1 +1,2 @@
+- ### [Releases](../releases)
 - ### [API usage](./API-usage)
