@@ -18,7 +18,7 @@ mdx.Textures[0].Name = "Textures\\Footman1.blp";
 
 And now save the changes:
 ```cs
-mdx.SaveToFile("footman.new.mdx");
+mdx.SaveTo("footman.new.mdx");
 ```
 
 Result:
